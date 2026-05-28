@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg: #272149;
+  --color-surface: #1e1b4b;
+  --color-border: #2d2a6e;
+  --color-text-primary: #ece9ff;
+  --color-text-secondary: #7b78b8;
+  --color-text-muted: #4e4b8a;
+  --color-accent: #6c67d4;
+  --color-badge-bg: rgba(108, 103, 212, 0.12);
+  --color-badge-border: rgba(108, 103, 212, 0.3);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, sans-serif;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+
+/* 1400 × 900 */
+@media (max-width: 1440px) {
+  :root {
+    --sidebar-w: 64px;
+  }
+}
+
+/* 1920 × 1080 - default */
+/* Tablet / smaller desktop */
+@media (max-width: 900px) {
+  .coming-soon-layout {
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 48px 32px !important;
+    gap: 48px !important;
+  }
+
+  .coming-soon-mascot {
+    width: 240px !important;
+    height: 300px !important;
+  }
+
+  .coming-soon-sidebar {
+    display: none !important;
+  }
+
+  .coming-soon-main {
+    margin-left: 0 !important;
+  }
+}
