@@ -169,7 +169,7 @@ export async function ComingSoonPage({ locale }: ComingSoonPageProps) {
             width={383} 
             height={ isFR ? 852 : 853} 
             style={{
-              width: "100%", 
+              width: "auto", 
               height: "auto",
             }}
             priority
